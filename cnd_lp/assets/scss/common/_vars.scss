@@ -1,0 +1,23 @@
+// ==========================================================================
+//
+// VARIABLES
+//
+// ==========================================================================
+
+$breakPoint: 768px !default;
+
+$pcMinWidth: 1400px;
+$spMinWidth: 375px;
+
+:root {
+  --colorMainText: #867D73;
+  --colorOtherText: #4A4A4A;
+  --colorLink: #0F0F0F;
+  --colorMain: #FFFFFF;
+  --colorbg: #F2F1EA;
+  --accent: #ff7f6f;
+  --fontWeightBold: 700;
+  --fontMed: 600;
+  --fontBase: "Zen Maru Gothic", sans-serif;
+
+}

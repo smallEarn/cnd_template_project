@@ -1,0 +1,418 @@
+// ==========================================================================
+//
+//   recruit
+//
+// ==========================================================================
+@use '../common/vars'  as var;
+@use '../common/mixin'  as mixin;
+
+.recruit {
+    background-image: url("../img/recruit-bg.png");
+    background-repeat: no-repeat;
+    background-position: center 4rem;
+    background-size: cover;
+    background-color: #F2F1EA;
+    padding-bottom: 0.5rem;
+
+    &__inner {
+        width: 100%;
+        margin: 0 auto;
+        padding: 16rem 2rem 0;
+    }
+
+    &__headerimg {
+        width: 5.8rem;
+        height: 4.9rem;
+        display: block;
+        margin: 0 auto;
+        position: relative;
+        top: -6rem;
+        left: 1rem;
+    }
+
+    &__heading {
+        font-size: 4.8rem;
+        font-weight: var(--fontWeightBold);
+        font-family: var(--fontBase);
+        color: var(--colorMainText);
+        text-align: center;
+        margin-bottom: 3rem;
+        position: relative;
+        top: -6rem;
+        left: 1rem;
+        letter-spacing: 0.06rem;
+    }
+
+    &__card {
+        background: #ffffff;
+        border-radius: 6rem;
+        padding: 5.5rem 10rem 7.5rem;
+        position: relative;
+        left: 1rem;
+        max-width: 141.4rem;
+        margin: 0 auto;
+    }
+
+    .nextcard {
+        position: relative;
+        left: 1rem;
+        max-width: 141.4rem;
+        margin: 5rem auto 0;
+
+        .recruit__row:nth-child(4) {
+            padding: 2.5rem 0 0 0;
+        }
+    }
+
+    &__table {
+        margin: 0;
+    }
+
+    .below {
+        margin-top: -1rem;
+    }
+
+    &__row {
+        display: grid;
+        grid-template-columns: 13.5rem 1fr;
+        column-gap: 10rem;
+        padding: 2.5rem 0;
+        border-top: 0.0625rem solid rgba(120, 118, 109, 0.45);
+
+        &:first-child {
+            border-top: 0;
+        }
+
+        &:nth-child(n + 4):nth-child(-n + 6) {
+            padding: 0.8rem 0;
+        }
+    }
+
+    .nextcard {
+        .recruit__row:nth-child(3) {
+            padding: 0.8rem 0;
+        }
+    }
+
+    &__th,
+    &__td {
+        margin: 0;
+        color: var(--colorMainText);
+        font-size: 2.1rem;
+        font-family: var(--fontBase);
+        line-height: 1.7;
+        letter-spacing: 0.06em;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+
+        span {
+            display: contents;
+        }
+    }
+
+    &__th {
+        position: relative;
+        font-weight: var(--fontMed);
+        padding-left: 2rem;
+
+        &::before {
+            content: "・";
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--colorMainText);
+        }
+    }
+
+    &__sched {
+        max-width: 95.1rem;
+        margin: 10.5rem auto 0;
+        padding: 2.5rem 0 8.5rem;
+        position: relative;
+    }
+
+    &__schedTitle {
+        background: #867D73;
+        color: #fff;
+        font-size: 3.6rem;
+        font-weight: var(--fontWeightBold);
+        font-family: var(--fontBase);
+        border-radius: 5rem;
+        text-align: center;
+        letter-spacing: 0.06em;
+        position: absolute;
+        top: -0.5rem;
+        left: 50.5%;
+        transform: translateX(-50%);
+        width: 27.9rem;
+        height: 5.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    &__schedRow {
+        display: grid;
+        grid-template-columns: 9.5rem 1fr;
+        align-items: center;
+        column-gap: 25rem;
+        padding: 4rem 0;
+        border-top: 0.0625rem solid rgba(120, 118, 109, 0.45);
+
+        &:last-child {
+            border-bottom: 0.0625rem solid rgba(120, 118, 109, 0.45);
+            align-self: center;
+            padding-top: 2.5rem;
+        }
+    }
+
+    &__schedRow:nth-of-type(2) {
+        .recruit__time {
+            align-self: start;
+        }
+    }
+
+    &__schedRow:nth-of-type(2) {
+        .recruit__text {
+            line-height: 1.6;
+        }
+    }
+
+    &__schedRow:nth-of-type(2) {
+        padding-bottom: 3rem;
+        white-space: nowrap;
+    }
+
+    &__time {
+        margin: 0;
+        font-size: 3rem;
+        font-weight: var(--fontWeightBold);
+        font-family: var(--fontBase);
+        color: #fff;
+        text-align: center;
+        padding: 0.45rem 0;
+        border-radius: 5rem;
+        letter-spacing: 0.06em;
+        width: 27.9rem;
+        height: 5.5rem;
+        position: relative;
+        left: 5rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        &--green {
+            background: #72C6A9;
+        }
+
+        &--pink {
+            background: #ED8DA0;
+            position: relative;
+            top: -1.5rem;
+        }
+
+        &--blue {
+            background: #75B5E9;
+            position: relative;
+            top: -1rem;
+        }
+    }
+
+    &__text {
+        margin: 1rem 0 0 4rem;
+        font-size: 3rem;
+        font-weight: var(--fontWeightBold);
+        font-family: var(--fontBase);
+        color: var(--colorMainText);
+        line-height: 1.8;
+        letter-spacing: 0.06em;
+
+        span {
+            display: block;
+        }
+    }
+
+    &__time {
+        margin-top: 2rem;
+    }
+
+    @include mixin.mq(sp) {
+        background-image: url("../img/recruit-sp-bg.png");
+        background-repeat: no-repeat;
+        background-position: center 3rem;
+        background-size: contain;
+        background-color: #F2F1EA;
+
+        &__inner {
+            padding: 7rem 2.5rem 0;
+        }
+
+        &__headerimg {
+            width: 4.2rem;
+            height: auto;
+            top: -3.2rem;
+            left: 0;
+        }
+
+        &__heading {
+            font-size: 2.9rem;
+            top: -3.2rem;
+            left: 0;
+            margin-bottom: -2.5rem;
+            letter-spacing: 0.06em;
+        }
+
+        &__card {
+            max-width: 100%;
+            left: 0;
+            border-radius: 3rem;
+            padding: 1.5rem 2rem 4rem;
+        }
+
+        .nextcard {
+            max-width: 100%;
+            left: 0;
+            margin: 2.5rem auto 0;
+            padding-bottom: 6rem;
+
+            .recruit__row:nth-child(4) {
+                padding: 0;
+                margin-top: 0.5rem;
+            }
+        }
+
+        &__row {
+            display: grid;
+            grid-template-columns: 1fr;
+            padding-bottom: 0rem;
+            border-top: 0;
+            margin-bottom: -1rem;
+
+            &:first-child {
+                border-top: 0;
+            }
+
+            &:nth-child(n + 4):nth-child(-n + 6) {
+                margin-top: 3rem;
+                padding: 0;
+            }
+        }
+
+        .nextcard {
+            .recruit__row:nth-child(3) {
+                padding: 2.2rem 0;
+            }
+        }
+
+        &__th,
+        &__td {
+            letter-spacing: 0.06em;
+            align-items: flex-start;
+        }
+
+        &__th {
+            padding-left: 2.2rem;
+            font-size: 1.8rem;
+
+            &::before {
+                top: 0.2em;
+                transform: none;
+            }
+        }
+
+        &__td {
+            display: block;
+            padding-left: 2.2rem;
+            font-size: 1.5rem;
+            line-height: 1.6;
+            letter-spacing: 0;
+
+            .u-sp {
+                display: inline;
+            }
+        }
+
+        .below {
+            margin-top: -0.7rem;
+        }
+
+        &__sched {
+            max-width: 100%;
+            margin: -5.8rem auto 0;
+            padding: 5rem 2rem 6rem;
+            position: relative;
+        }
+
+        &__schedTitle {
+            position: relative;
+            top: 5rem;
+            left: auto;
+            transform: none;
+            width: 20rem;
+            height: 3.8rem;
+            margin: 0 auto 3rem;
+            font-size: 2rem;
+            border-radius: 3rem;
+        }
+
+        &__schedRow {
+            grid-template-columns: 1fr;
+            column-gap: 0;
+            padding: 4rem 0 0.5rem;
+            text-align: center;
+
+            &:last-child {
+                padding-top: 1.6rem;
+            }
+        }
+
+        &__schedRow:nth-of-type(2) {
+            white-space: normal;
+            padding-bottom: 0.2rem;
+            padding-top: 2.3rem;
+
+            .recruit__time {
+                align-self: center;
+                position: relative;
+                left: -2rem;
+            }
+
+            .recruit__text {
+                line-height: 1.7;
+            }
+        }
+
+        &__time {
+            position: static;
+            left: auto;
+            top: auto;
+            width: 14rem;
+            height: 3rem;
+            margin: 0 auto;
+            font-size: 1.5rem;
+        }
+
+        &__time--pink,
+        &__time--blue {
+            top: auto;
+        }
+
+        &__text {
+            margin: 1rem auto 0.5rem;
+            padding: 0 1rem;
+            font-size: 1.6rem;
+            line-height: 1.7;
+            text-align: center;
+
+            span {
+                display: block;
+                white-space: nowrap;
+                position: relative;
+                left: -1.5rem;
+            }
+        }
+    }
+}
+
